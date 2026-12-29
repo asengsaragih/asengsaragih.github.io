@@ -1,241 +1,273 @@
 {
-    "home": {
-        "name": "Aldi Saragih",
-        "description": "<span>Programmer</span> dalam mengembangkan aplikasi web dengan <span><i>framework Laravel</i></span>, pemrograman <span><i>Java (Mobile)</i></span>, dan mengelola <span><i>Database SQL </i></span>. Berfokus pada teknologi terkini, efisiensi desain, serta solusi inovatif yang mendukung performa, skalabilitas, dan keamanan untuk pertumbuhan bisnis yang berkelanjutan"
+  "profile": {
+    "name": "Aldi Wahyu Saragih",
+    "shortName": "Aldi Saragih",
+    "role": {
+      "id": "Backend Developer",
+      "en": "Backend Developer"
     },
+    "headline": {
+      "id": "Mengembangkan sistem backend dengan PHP, Laravel, dan SQL.",
+      "en": "Building backend systems with PHP, Laravel, and SQL."
+    },
+    "summary": {
+      "id": "Backend Developer yang berfokus pada PHP (Laravel) dan arsitektur database SQL. Berpengalaman mengembangkan platform pendidikan, sistem penerimaan mahasiswa, serta integrasi API. Memperhatikan optimasi data, skalabilitas, dan reliabilitas aplikasi.",
+      "en": "Backend Developer focused on PHP (Laravel) and SQL database architecture. Experienced in building education platforms, student admission systems, and API integrations, with attention to data optimization, scalability, and application reliability."
+    },
+    "location": {
+      "id": "Bandung, Indonesia",
+      "en": "Bandung, Indonesia"
+    }
+  },
+  "navigation": [
+    {
+      "id": "Tentang",
+      "en": "About",
+      "href": "#about"
+    },
+    {
+      "id": "Pengalaman",
+      "en": "Experience",
+      "href": "#experience"
+    },
+    {
+      "id": "Keahlian",
+      "en": "Skills",
+      "href": "#skills"
+    },
+    {
+      "id": "Pendidikan",
+      "en": "Education",
+      "href": "#education"
+    },
+    {
+      "id": "Kontak",
+      "en": "Contact",
+      "href": "#contact"
+    }
+  ],
+  "sections": {
     "about": {
-        "profile_pic" : "https://avatars.githubusercontent.com/u/49329871?v=4",
-        "description": "<i>Hello world!!!.</i> Saya Aldi Wahyu Saragih yang dikenal sebagai Aldi. Saya berasal dari Kota Medan, Indonesia. Saya adalah seorang programmer profesional dengan keahlian dalam merancang, mengembangkan, dan mengimplementasikan aplikasi skalabel berkinerja tinggi. Mahir dalam framework Laravel, bahasa pemrograman Java, dan pengelolaan database SQL. Berfokus pada inovasi, efisiensi, dan keamanan untuk memberikan solusi teknologi yang mendorong pertumbuhan bisnis yang optimal dan nilai tambah",
-        "detail_contact": "<span>Aldi Wahyu Saragih</span><br><span>Kota Medan, Sumatera Utara, Indonesia</span><br><span>+62 821-6560-7625</span><br><span>aldiwahyu.saragih@gmail.com</span>",
-        "cv": "https://raw.githubusercontent.com/asengsaragih/asengsaragih.github.io/master/images/portfolio/CV%20-%20Aldi%20Wahyu%20Saragih.pdf"
+      "id": "Tentang",
+      "en": "About"
     },
-    "biograph": {
-        "educations": [
-            {
-                "title": "Universitas Bina Nusantara",
-                "description": "S1 Computer Science (3.34 GPA)",
-                "start_date": "Agustus 2021",
-                "end_date": "Juli 2023"
-            },
-            {
-                "title": "Universitas Telkom",
-                "description": "D3 Rekayasa Perangkat Lunak Aplikasi (3.47 GPA)",
-                "start_date": "Agustus 2017",
-                "end_date": "Juni 2020"
-            }
-        ],
-        "experiences": [
-            {
-                "title": "Direktorat Pusat Teknologi Informasi, Universitas Telkom",
-                "type": "Full Time - Backend Developer",
-                "description": "Bertanggung jawab penuh dalam pengembangan dan pemeliharaan sistem Penerimaan Mahasiswa Baru (PMB) Universitas Telkom, termasuk merancang dan mengimplementasikan arsitektur backend menggunakan Laravel, mengembangkan API untuk integrasi dengan sistem pembayaran (FinPay) dan notifikasi Email, mengelola database PostgreSQL, serta berkolaborasi dengan tim Frontend dan Security dalam pengembangan fitur baru, sambil melakukan troubleshooting dan pemeliharaan sistem secara berkala.",
-                "start_date": "Maret 2021",
-                "end_date": "November 2024"
-            },
-            {
-                "title": "Four Vision Media",
-                "type": "Kontrak - Android Development",
-                "description": "Berfokus pada pengembangan aplikasi mobile untuk platform Android Bertanggung jawab atas seluruh siklus pengembangan aplikasi, mulai dari perancangan user interface (UI) dan user experience (UX) yang intuitif, implementasi fitur-fitur aplikasi menggunakan bahasa Java dan Android Studio, hingga pengujian dan peluncuran aplikasi di Google Play Store.",
-                "start_date": "September 2020",
-                "end_date": "Maret 2021"
-            },
-            {
-                "title": "Bandung Techno Park, Universitas Telkom",
-                "type": "Magang - Website Development",
-                "description": "Berperan strategis dalam mendukung promosi dan branding Bandung Techno Park. Bertugas merancang landing page yang menarik menggunakan WordPress untuk memperkenalkan berbagai produk unggulan, sekaligus mengembangkan template website resmi Bandung Techno Park Universitas Telkom. Dengan fokus pada desain profesional dan fungsionalitas optimal.",
-                "start_date": "Januari 2020",
-                "end_date": "April 2020"
-            },
-            {
-                "title": "Sahaware Software Company",
-                "type": "Speaker Dilo Coding Class - AngularJS Basic",
-                "description": "Menjadi pembicara dalam acara pelatihan pembuatan website sederhana menggunakan Framework AngularJS, yang diselenggarakan oleh Sahaware Software Company. Berbagi pengetahuan dan pengalaman dalam pengembangan web modern untuk membantu peserta memahami konsep dasar dan penerapan AngularJS secara praktis.",
-                "start_date": "Juni 2019",
-                "end_date": "Juli 2019"
-            },
-            {
-                "title": "Telkom University",
-                "type": "Asisten Praktikum - Telkom University",
-                "description": "Berkontribusi dalam pembelajaran mahasiswa Universitas Telkom di Fakultas Ilmu Terapan dengan membimbing pemahaman konsep HTML, CSS, JavaScript, desain database, SQL, serta penggunaan sistem manajemen basis data, mendukung penyelesaian tugas praktikum dan proyek, serta memberikan dukungan teknis selama proses pembelajaran.",
-                "start_date": "Agustus 2018",
-                "end_date": "Mei 2019"
-            }
-        ]
+    "experience": {
+      "id": "Pengalaman",
+      "en": "Experience"
     },
-    "portofolio": [
+    "skills": {
+      "id": "Keahlian",
+      "en": "Skills"
+    },
+    "education": {
+      "id": "Pendidikan",
+      "en": "Education"
+    },
+    "contact": {
+      "id": "Kontak",
+      "en": "Contact"
+    }
+  },
+  "experience": [
+    {
+      "organization": "Teknologi Digital Pesat",
+      "role": {
+        "id": "Backend Developer",
+        "en": "Backend Developer"
+      },
+      "location": {
+        "id": "Bandung, Indonesia",
+        "en": "Bandung, Indonesia"
+      },
+      "period": null,
+      "description": {
+        "id": "Berkontribusi pada pengembangan platform terpadu untuk mendukung akses layanan pendidikan bagi institusi pendidikan di Indonesia. Mengembangkan sistem backend untuk kebutuhan operasional dan manajemen pendidikan, serta berkolaborasi dengan tim developer dan DevOps.",
+        "en": "Contributed to an integrated platform that supports access to education services for educational institutions in Indonesia. Developed backend systems for operational and education management needs, collaborating with developer and DevOps teams."
+      },
+      "highlights": [
         {
-            "title": "Penerimaan Mahasiswa Baru - Telkom University",
-            "short_label": "Website Development",
-            "short_desc": "PMB - Telkom University",
-            "image": "images/portfolio/website-admission.png",
-            "modals_image": "images/portfolio/modals/m-website-admission.png",
-            "long_desc": "Aplikasi seleksi mahasiswa baru (SMB) Telkom University merupakan aplikasi yang mempermudah calon mahasiswa baru untuk mendapatkan informasi berkaitan dengan seleksi mahasiswa baru. <a href='https://situ-adm.telkomuniversity.ac.id/admission/'>https://situ-adm.telkomuniversity.ac.id/admission/</a>",
-            "long_label": "Website Development, Laravel Framework, PostgreSQL, ",
-            "preview_url": "https://drive.google.com/file/d/13xcnwCG457QRgnDE_NQwGKoDycUot5u-/view?usp=sharing"
+          "id": "Pengembangan backend untuk platform pendidikan",
+          "en": "Backend development for an education platform"
         },
         {
-            "title": "Sapa Alumni - Telkom University",
-            "short_label": "Website Development",
-            "short_desc": "Forum Salam Alumni - Telkom University",
-            "image": "images/portfolio/website-sapaalumni.jpg",
-            "modals_image": "images/portfolio/modals/m-website-sapaalumni.jpg",
-            "long_desc": "Aplikasi Sapa Alumni atau yang dulu disebut Aplikasi Form Alumni merupakan aplikasi yang digunakan untuk pendataan alumni Telkom University .",
-            "long_label": "Website Development, Laravel Framework, PostgreSQL",
-            "preview_url": "https://drive.google.com/file/d/1-K1r4u-yjjMf8YXr4Z1XUrN8B-OIAO1m/view?usp=sharing"
-        },
-        {
-            "title": "Checkin - Telkom University",
-            "short_label": "Website Development",
-            "short_desc": "Aplikasi Absensi Pegawai - Telkom University",
-            "image": "images/portfolio/website-checkin.jpg",
-            "modals_image": "images/portfolio/modals/m-website-checkin.jpg",
-            "long_desc": "Aplikasi Checkin merupakan aplikasi yang digunakan untuk Checkin kehadiran pegawai dan mengelola data kehadiran pegawai setiap harinya. Aplikasi terdiri dari beberapa fitur untuk menunjang proses Checkin kehadiran pegawai Telkom University diantaranya adalah fitur untuk checkin kehadiran pegawai, konfirmasi kehadiran pegawai, persetujuan konfirmasi kehadiran pegawai, dashboard kehadiran pegawai serta pengelolaan data kehadiran pegawai",
-            "long_label": "Website Development, Laravel Framework, PostgreSQL, ",
-            "preview_url": "https://drive.google.com/file/d/1Dad4geKzpwQltsAGtY7Vhzmp7PzE8lbm/view?usp=sharing"
-        },
-        {
-            "title": "My Tel-U Dashboard - Telkom University",
-            "short_label": "Website Development",
-            "short_desc": "Dashboard PMB - Telkom University",
-            "image": "images/portfolio/website-dashboard.jpg",
-            "modals_image": "images/portfolio/modals/m-website-dashboard.jpg",
-            "long_desc": "My Tel-U Dashboard Admisi merupakan aplikasi yang dikelola oleh admisi unit SMB Telkom University, dimana untuk memantau perkembangan pendaftar Telkom University, dari segi kegiatan, pemantauan pin, pendaftar, laporan akhir dan kuesioner selain itu My Tel-U Dashboard juga menampilkan prodi favorit, dan fakultas favorit, provinsi pendaftar, kota pendaftar, asal sekolah pendaftar yang dilihat dari banyaknya pendaftar.",
-            "long_label": "Website Development, Laravel Framework, PostgreSQL",
-            "preview_url": "https://drive.google.com/file/d/1rndAWsvWz1KKIC33h3A5Q3-55FtV7ASf/view?usp=sharing"
-        },
-        {
-            "title": "Utang Piutang App",
-            "short_label": "Android Development",
-            "short_desc": "Utang Piutang - Pencatat Utang",
-            "image": "images/portfolio/android-debt.jpg",
-            "modals_image": "images/portfolio/modals/m-android-debt.jpg",
-            "long_desc": "Didesain untuk mencatat utang piutang, aplikasi ini mempermudah dalam melakukan pencatatan utang. Dilengkapi dengan fitur cicilan, riwayat, label, grafik, notifikasi, multi mata uang dan pemulihan data (Backup Restore data).",
-            "long_label": "Android Development, Java, Room Database, In-app-purchased, Firebase, MVVM",
-            "preview_url": "https://play.google.com/store/apps/details?id=com.suncode.debt&hl=id&gl=ID"
-        },
-        {
-            "title": "Horoscope App",
-            "short_label": "Android Development",
-            "short_desc": "Horoscope - Aplikasi Horoscope API",
-            "image": "images/portfolio/android-horoscope.jpg",
-            "modals_image": "images/portfolio/modals/m-android-horoscope.jpg",
-            "long_desc": "Aplikasi horoscope, menampilkan data zodiak dalam 3 kategori (Hari ini, Kemarin dan Besok). Aplikasi ini menggunakan data API : Aztro API",
-            "long_label": "Android Development, Java, Retrofit, API",
-            "preview_url": "https://github.com/asengsaragih/AndroidHoroscopeApp"
-        },
-        {
-            "title": "Random Image App",
-            "short_label": "Android Development",
-            "short_desc": "Random Image - Aplikasi Random Image API",
-            "image": "images/portfolio/android-image.jpg",
-            "modals_image": "images/portfolio/modals/m-android-image.jpg",
-            "long_desc": "Aplikasi random image, menampilkan 100 gambar secara acak dan dapat diunduh kedalam storage internal android. Aplikasi ini menggunakan data image API : Picsum Photo",
-            "long_label": "Android Development, Glide, Retrofit, Java, Okhttp",
-            "preview_url": "https://github.com/asengsaragih/AndroidImageApp"
-        },
-        {
-            "title": "Weather App",
-            "short_label": "Android Development",
-            "short_desc": "Weather - Aplikasi Weather API",
-            "image": "images/portfolio/android-weather.jpg",
-            "modals_image": "images/portfolio/modals/m-android-weather.jpg",
-            "long_desc": "Aplikasi Menampilkan data perkiraan cuaca dalam 5 hari kedepan, aplikasi menggunakan data API : Yahoo Weather API",
-            "long_label": "Android Development, Glide, Retrofit, Java, API",
-            "preview_url": "https://github.com/asengsaragih/AndroidWeatherApp"
-        },
-        {
-            "title": "Poem App",
-            "short_label": "Android Development",
-            "short_desc": "Poem - Aplikasi Puisi API",
-            "image": "images/portfolio/android-poem.jpg",
-            "modals_image": "images/portfolio/modals/m-android-poem.jpg",
-            "long_desc": "Aplikasi Puisi, menampilkan puisi random dalam berbagai ragam Bahasa. Aplikasi Menggunakan data API : Poemist API",
-            "long_label": "Android Development, Shimmer, Retrofit, Java, API",
-            "preview_url": "https://github.com/asengsaragih/AndroidPoemApp"
-        },
-        {
-            "title": "Monitoring Banjir App",
-            "short_label": "Android Development",
-            "short_desc": "Monitoring Banjir Dengan LoRaWan",
-            "image": "images/portfolio/android-banjir.jpg",
-            "modals_image": "images/portfolio/modals/m-android-banjir.jpg",
-            "long_desc": "Aplikasi Monitoring Banjir merupakan aplikasi pemantauan banjir dini yang dibangun dengan tujuan untuk menampilkan data banjir di sekitaran kit banjir / prototype bagi masyarakat secara lebih mudah dan efesien. Aplikasi ini dibangun menggunakan LoRa yang bertujuan untuk memberikan data secara realtime.",
-            "long_label": "Android Development, Firebase, LoRa GPS",
-            "preview_url": "https://asengsaragih.github.io/Portofolio/android/banjir.html"
-        },
-        {
-            "title": "Dtres Catering App",
-            "short_label": "Android Development",
-            "short_desc": "Dtres Catering - Aplikasi Catering Makanan",
-            "image": "images/portfolio/android-dtres.jpg",
-            "modals_image": "images/portfolio/modals/m-android-dtres.jpg",
-            "long_desc": "Aplikasi Dtres Catering dapat membantu pengguna membeli dan menjual makanan dalam jumlah besar, Aplikasi ini terdiri dari 2 Role (Penjual dan Pembeli).",
-            "long_label": "Android Development, Firebase",
-            "preview_url": "https://asengsaragih.github.io/Portofolio/android/dtres.html"
-        },
-        {
-            "title": "Utang App",
-            "short_label": "Android Development",
-            "short_desc": "Utang - Aplikasi Pencatat Utang Piutang",
-            "image": "images/portfolio/android-utang.jpg",
-            "modals_image": "images/portfolio/modals/m-android-utang.jpg",
-            "long_desc": "Aplikasi Utang dapat membantu pengguna dalam melakukan pencatatan utang maupun piutang secara pribadi. Aplikasi ini memungkinkan pengguna tidak perlu lagi melakukan pencatatan utang secara manual di buku. Aplikasi ini dapat mencatat kapan, berapa, dan dari atau kepada siapa utang dipinjamkan.",
-            "long_label": "ANDROID DEVELOPMENT, JAVA, SQLITE",
-            "preview_url": "https://asengsaragih.github.io/Portofolio/android/utang.html"
-        },
-        {
-            "title": "Manager Keuangan Mahasiswa",
-            "short_label": "Android Development",
-            "short_desc": "Manager Keuangan Mahasiswa - Aplikasi pencatat keuangan mahasiswa",
-            "image": "images/portfolio/android-manager.jpg",
-            "modals_image": "images/portfolio/modals/m-android-manager.jpg",
-            "long_desc": "Aplikasi Manager Keuangan Mahasiswa, dapat membantu para mahasiswa dalam mengatur keuangan yang dimiliki. Aplikasi ini memiliki fitur Pencatat (Pengeluaran dan Pemasukan), Hutang dan Wishlist (Keinginan untuk dibeli).",
-            "long_label": "Android Development, Java, SQLite",
-            "preview_url": "https://asengsaragih.github.io/Portofolio/android/mkm.html"
-        },
-        {
-            "title": "Monitoring Banjir",
-            "short_label": "Web Development",
-            "short_desc": "Monitoring Banjir Dengan LoRaWan",
-            "image": "images/portfolio/website-banjir.jpg",
-            "modals_image": "images/portfolio/modals/m-website-banjir.jpg",
-            "long_desc": "Aplikasi Monitoring Banjir merupakan aplikasi pemantauan banjir dini yang dibangun dengan tujuan untuk menampilkan data banjir di sekitaran kit banjir / prototype bagi masyarakat secara lebih mudah dan efesien. Aplikasi ini dibangun menggunakan LoRa yang bertujuan untuk memberikan data secara realtime.",
-            "long_label": "Android Development, Firebase, LoRa GPS",
-            "preview_url": "https://asengsaragih.github.io/Portofolio/website/banjir.html"
-        },
-        {
-            "title": "Studia",
-            "short_label": "Website Development",
-            "short_desc": "Studia",
-            "image": "images/portfolio/website-studia.jpg",
-            "modals_image": "images/portfolio/modals/m-website-studia.jpg",
-            "long_desc": "Learning Management System (LMS) / E -Learning, Software, Training, and Consulting.",
-            "long_label": "Webdesign, Bootstrap, Javascript",
-            "preview_url": "https://asengsaragih.github.io/ProductBTPStudia"
-        },
-        {
-            "title": "Greeting Web",
-            "short_label": "Web Development",
-            "short_desc": "Greeting Day Website",
-            "image": "images/portfolio/website-greeting.jpg",
-            "modals_image": "images/portfolio/modals/m-website-greeting.jpg",
-            "long_desc": "Simple Website untuk memberikan salam sesuai dengan waktu",
-            "long_label": "Webdesign, Html, Javascript",
-            "preview_url": "https://asengsaragih.github.io/GreetingDayWebsite/index.html?aseng"
+          "id": "Kolaborasi terkait skalabilitas, reliabilitas, dan performa sistem",
+          "en": "Collaboration on system scalability, reliability, and performance"
         }
-    ],
-    "social_media": [
+      ],
+      "technologies": []
+    },
+    {
+      "organization": "Direktorat Pusat Teknologi Informasi Telkom University",
+      "role": {
+        "id": "Backend Developer",
+        "en": "Backend Developer"
+      },
+      "location": {
+        "id": "Bandung, Indonesia",
+        "en": "Bandung, Indonesia"
+      },
+      "period": null,
+      "description": {
+        "id": "Mengembangkan dan memelihara sistem Penerimaan Mahasiswa Baru (PMB) yang melayani calon mahasiswa. Pekerjaan mencakup backend Laravel, integrasi pembayaran dan notifikasi email, serta pengelolaan database PostgreSQL. Berkolaborasi dengan tim frontend dan security untuk troubleshooting dan pemeliharaan sistem.",
+        "en": "Developed and maintained the New Student Admission (PMB) system serving prospective students. Work included a Laravel backend, payment and email notification integrations, and PostgreSQL database management. Collaborated with frontend and security teams on troubleshooting and system maintenance."
+      },
+      "highlights": [
         {
-            "link": "https://github.com/asengsaragih",
-            "icon": "fa fa-github"
+          "id": "Mengembangkan dan memelihara sistem PMB",
+          "en": "Developed and maintained the student admission system"
         },
         {
-            "link": "https://www.linkedin.com/in/aldi-saragih/",
-            "icon": "fa fa-linkedin"
+          "id": "Mengintegrasikan pembayaran dan notifikasi email",
+          "en": "Integrated payment and email notifications"
         },
         {
-            "link": "mailto:aldiwahyu.saragih@gmail.com?subject=Portofolio Aldi Saragih",
-            "icon": "fa fa-envelope"
+          "id": "Mengelola database PostgreSQL",
+          "en": "Managed the PostgreSQL database"
         }
-    ]
+      ],
+      "technologies": ["Laravel", "PostgreSQL"]
+    },
+    {
+      "organization": "Vision Media",
+      "role": {
+        "id": "Android Developer",
+        "en": "Android Developer"
+      },
+      "location": {
+        "id": "Bandung, Indonesia",
+        "en": "Bandung, Indonesia"
+      },
+      "period": null,
+      "description": {
+        "id": "Mengembangkan aplikasi Android dari perancangan antarmuka dan pengalaman pengguna hingga implementasi fitur. Melakukan pengujian dan membantu proses publikasi aplikasi ke Google Play Store.",
+        "en": "Developed Android applications from interface and user experience design through feature implementation. Tested the applications and supported their release on the Google Play Store."
+      },
+      "highlights": [
+        {
+          "id": "Mengembangkan fitur aplikasi Android",
+          "en": "Built Android application features"
+        },
+        {
+          "id": "Menguji dan membantu publikasi ke Google Play Store",
+          "en": "Tested and supported release on the Google Play Store"
+        }
+      ],
+      "technologies": ["Android"]
+    },
+    {
+      "organization": "Bandung Techno Park",
+      "role": {
+        "id": "Web Development Intern",
+        "en": "Web Development Intern"
+      },
+      "location": {
+        "id": "Bandung, Indonesia",
+        "en": "Bandung, Indonesia"
+      },
+      "period": null,
+      "description": {
+        "id": "Berkontribusi pada pengembangan website dengan membuat landing page untuk mempromosikan produk Bandung Techno Park dan template halaman untuk situs resminya. Memperhatikan konsistensi visual, tata letak, dan aksesibilitas halaman.",
+        "en": "Contributed to website development by creating landing pages to promote Bandung Techno Park products and page templates for its official website. Focused on visual consistency, layout, and page accessibility."
+      },
+      "highlights": [
+        {
+          "id": "Membuat landing page dan template halaman website",
+          "en": "Created landing pages and website page templates"
+        },
+        {
+          "id": "Menjaga konsistensi visual dan aksesibilitas halaman",
+          "en": "Maintained visual consistency and page accessibility"
+        }
+      ],
+      "technologies": []
+    }
+  ],
+  "skills": [
+    {
+      "category": {
+        "id": "Backend",
+        "en": "Backend"
+      },
+      "items": ["PHP", "Laravel", "API integration"]
+    },
+    {
+      "category": {
+        "id": "Database",
+        "en": "Database"
+      },
+      "items": ["SQL", "PostgreSQL", "Database architecture", "Data optimization"]
+    },
+    {
+      "category": {
+        "id": "Platform",
+        "en": "Platforms"
+      },
+      "items": ["Android", "Web development"]
+    },
+    {
+      "category": {
+        "id": "Praktik rekayasa",
+        "en": "Engineering practices"
+      },
+      "items": ["Scalability", "Reliability", "Troubleshooting", "System maintenance"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Binus University",
+      "degree": {
+        "id": "Sarjana Informatika",
+        "en": "Bachelor's Degree in Informatics"
+      },
+      "period": "2017 - 2020",
+      "location": {
+        "id": "Jakarta, Indonesia",
+        "en": "Jakarta, Indonesia"
+      }
+    },
+    {
+      "institution": "Telkom University",
+      "degree": {
+        "id": "Diploma Rekayasa Perangkat Lunak",
+        "en": "Diploma in Software Engineering"
+      },
+      "period": "2021 - 2023",
+      "location": {
+        "id": "Bandung, Indonesia",
+        "en": "Bandung, Indonesia"
+      }
+    }
+  ],
+  "contact": {
+    "email": "aldiwahyu.saragih@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/aldi-saragih",
+    "github": "https://github.com/asengsaragih",
+    "website": "https://asengsaragih.github.io/"
+  },
+  "ui": {
+    "menuOpen": {
+      "id": "Buka menu navigasi",
+      "en": "Open navigation menu"
+    },
+    "menuClose": {
+      "id": "Tutup menu navigasi",
+      "en": "Close navigation menu"
+    },
+    "emailCta": {
+      "id": "Kirim email",
+      "en": "Send an email"
+    },
+    "languageLabel": {
+      "id": "Bahasa",
+      "en": "Language"
+    },
+    "footerCopyright": {
+      "id": "Hak cipta Aldi Saragih",
+      "en": "Copyright Aldi Saragih"
+    },
+    "dataError": {
+      "id": "Konten portfolio tidak dapat dimuat. Silakan coba muat ulang halaman atau hubungi saya melalui email.",
+      "en": "Portfolio content could not be loaded. Please reload the page or contact me by email."
+    }
+  }
 }
